@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="./css.css">
+        <title>Geschichte Des Online-Streamings</title>
+    </head>
+  <body style="background-color:black">
+
+    <div id="twitch-embed"></div>
+    <div id="input"><input type="text"  ><button>Stream</button></div>
+    <script src="https://embed.twitch.tv/embed/v1.js"></script>
+    <script type="text/javascript">
+        document.getElementsByTagName("button")[0].addEventListener("click", ()=> {window.location.reload()})
+        new Twitch.Embed("twitch-embed", 
+        {  width: window.innerWidth, height: window.innerHeight*0.8, channel: document.getElementsByTagName("input")[0].value, parent: ["localhost", "fluecubic.github.io"] });
+    </script>
+  </body>
+</html>
